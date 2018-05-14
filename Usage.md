@@ -1,3 +1,9 @@
+## Installation
+
+    logstash-plugin install logstash-filter-schema_validation
+
+## Pipeline configuration
+
 ```
     schema_validation
     {
@@ -7,7 +13,7 @@
     }
 ```
 
-With a schema like:
+## Schema example
 
 ```
 {
